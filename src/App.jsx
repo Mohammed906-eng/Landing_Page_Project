@@ -1,6 +1,6 @@
 
 import './App.css'
-import Home from '../components/home'; 
+import Home from './assets/pages/home'; 
 function App() {
   
 
@@ -8,7 +8,7 @@ function App() {
     <>
    <Home/>
     </>
-  )
+  );
 }
 
 export default App
